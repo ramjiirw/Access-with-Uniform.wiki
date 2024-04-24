@@ -1,1 +1,3 @@
-Welcome to the Access-with-Uniform wiki!
+Welcome to the Access-with-Uniform wiki
+
+To download any image, right click the image, Save image as...
