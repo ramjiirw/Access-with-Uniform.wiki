@@ -1,6 +1,6 @@
 SR IVA
 
-![SR   IVA Relationship Diagram](https://github.com/ramjiirw/Access-with-Uniform/assets/160412030/56ce93ec-f843-44d7-b477-339e75849de3)
+![IVA SR](https://github.com/ramjiirw/Access-with-Uniform/assets/160412030/dd4873de-9923-4a08-891f-ace32e60a071)
 
 LI IVA
 
