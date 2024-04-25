@@ -1,5 +1,12 @@
 Welcome to the Access-with-Uniform wiki
 
+To see a larger image
+
+1. Right the image
+2. Select 'Open image in new tab'
+
+
+
 To download any image:
 
 1. Right click the image
