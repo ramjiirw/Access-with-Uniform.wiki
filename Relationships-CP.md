@@ -4,3 +4,8 @@ Food Registrations
 
 ![CP Food Registrations](https://github.com/ramjiirw/Access-with-Uniform/assets/160412030/69b8af30-b543-466e-ba3a-4c22f9f563ee)
 
+Unrated Businesses
+
+![CP - New Unrated Businesses](https://github.com/ramjiirw/Access-with-Uniform/assets/160412030/9fa319cc-8e2f-4bea-99bb-3fb58bce3cd7)
+
+
