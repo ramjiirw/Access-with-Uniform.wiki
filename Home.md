@@ -2,7 +2,7 @@ Welcome to the Access-with-Uniform wiki
 
 To see a larger image
 
-1. Right the image
+1. Right click the image
 2. Click 'Open image in new tab'
 
 
