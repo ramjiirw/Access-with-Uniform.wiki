@@ -1,4 +1,4 @@
-VAL() Convert Text to Numbers  
+VAL() - Convert Text to Numbers  
 
 ![image](https://github.com/ramjiirw/Access-with-Uniform/assets/160412030/f5d69f81-b53e-4fa5-9135-4ecffc3efeab)
 
