@@ -11,3 +11,6 @@ To download any image
 
 1. Right click the image
 2. Click 'Save image as...'
+
+
+
