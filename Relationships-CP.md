@@ -1,10 +1,12 @@
+### **CP Table Relationships**
+
 ![CP Relats](https://github.com/ramjiirw/Access-with-Uniform/assets/160412030/53011263-5803-458a-8657-6483f90d4ed7)
 
-Food Registrations
+### Food Registrations
 
 ![CP Food Registrations](https://github.com/ramjiirw/Access-with-Uniform/assets/160412030/69b8af30-b543-466e-ba3a-4c22f9f563ee)
 
-Unrated Businesses
+### Unrated Businesses
 
 ![CP - New Unrated Businesses](https://github.com/ramjiirw/Access-with-Uniform/assets/160412030/9fa319cc-8e2f-4bea-99bb-3fb58bce3cd7)
 
