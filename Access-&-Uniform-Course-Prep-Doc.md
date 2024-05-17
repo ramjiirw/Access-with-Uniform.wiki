@@ -1,4 +1,4 @@
-## Course Preparation delegates must follow
+### Course Preparation delegates must follow
 
 ### PDF Version
 
