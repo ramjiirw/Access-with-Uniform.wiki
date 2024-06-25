@@ -2,7 +2,7 @@
 
 ![image](https://github.com/ramjiirw/Access-with-Uniform/assets/160412030/707e37bf-ec42-4ddc-b27e-fbb7dec91ca7)
 
-### ### Applicants
+### Applicants
 
 ![image](https://github.com/ramjiirw/Access-with-Uniform/assets/160412030/3a665059-fce9-4938-acd8-2daed4ceca99)
 
