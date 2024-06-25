@@ -1,3 +1,15 @@
+**To see a larger image**
+
+1. Right click the image
+2. Click 'Open image in new tab'
+
+
+
+**To download any image**
+
+1. Right click the image
+2. Click 'Save image as...'
+
 ### Search Turnaround
 
 ![image](https://github.com/ramjiirw/Access-with-Uniform/assets/160412030/707e37bf-ec42-4ddc-b27e-fbb7dec91ca7)
