@@ -6,3 +6,6 @@
 
 ![image](https://github.com/user-attachments/assets/471305ee-3d46-4aa9-a04b-57428dc4f3ff)
 
+### Building Safety Regulator KPI & Uniform
+
+[BSR KPIs and where in Uniform v3.0.pdf](https://github.com/user-attachments/files/16373137/BSR.KPIs.and.where.in.Uniform.v3.0.pdf)
