@@ -1,4 +1,4 @@
-## MS Access Joins
+### MS Access Joins
 
 Number 1: This is the default MS Access join [Inner Join], where there are cases that match in the left and right tables
 
