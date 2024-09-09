@@ -1,10 +1,14 @@
 ### MS Access Joins
 
-Number 1: This is the default MS Access join [Inner Join], where there are cases that match in the left and right tables
+1: This is the default MS Access join [Inner Join], where there are cases that match in the left and right tables
+
+![image](https://github.com/user-attachments/assets/02dbcea8-70ca-4994-9334-f601b6bb30d8)
+
+
 
 Number 2: This join [Outer Left Join] will look for cases in the left table, and where there may or may not be matches in the right hand table
 
-![image](https://github.com/user-attachments/assets/ef8a99fb-cd20-490b-93dd-100cf97ad589)
+![image](https://github.com/user-attachments/assets/16fd3425-ffad-4b4d-bf3e-a8e397b8d664)
 
 
 
