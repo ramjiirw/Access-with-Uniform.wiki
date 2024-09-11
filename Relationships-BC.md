@@ -10,7 +10,7 @@
 
 ### BC Main Case Table Relationships
 
-![image](https://github.com/ramjiirw/Access-with-Uniform/assets/160412030/844c97b7-c08d-42bc-85d8-a00eb039f18b)
+![image](https://github.com/user-attachments/assets/9bbeede7-569a-4123-b980-913a29bfa005)
 
 ### BSR [Building Safety Regulator]
 
