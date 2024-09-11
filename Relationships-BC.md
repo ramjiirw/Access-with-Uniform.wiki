@@ -14,7 +14,7 @@
 
 ### BSR [Building Safety Regulator]
 
-![image](https://github.com/user-attachments/assets/2ba962a8-7917-4a24-99e0-4e971885b4d7)
+
 
 
 ### Building Safety Regulator KPI's & Uniform
@@ -23,4 +23,4 @@
 
 ### Non-Compliance Count
 
-![image](https://github.com/user-attachments/assets/673ddc23-58fe-4ae8-9a1a-8ec2e22bf5f4)
+
