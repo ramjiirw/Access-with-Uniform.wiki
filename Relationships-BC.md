@@ -1,10 +1,12 @@
-To see a larger image
-Right click the image
-Click 'Open image in new tab'
+**To see a larger image**
 
-To download any image
-Right click the image
-Click 'Save image as...'
+1. Right click the image
+2. Click 'Open image in new tab'
+
+**To download any image**
+
+1. Right click the image
+2. Click 'Save image as...'
 
 ### BC Main Case Table Relationships
 
