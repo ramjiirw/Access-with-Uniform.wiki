@@ -14,8 +14,7 @@
 
 ### BSR [Building Safety Regulator]
 
-![image](https://github.com/user-attachments/assets/b27ff281-73dd-4f55-abef-50795fa3b14d)
-
+![image](https://github.com/user-attachments/assets/a5b9e4fe-e96d-4a79-8bd6-81fe525cf943)
 
 
 
