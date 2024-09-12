@@ -12,4 +12,6 @@ LICASE > LIPARTY > LIPCONTACT
 
 ![image](https://github.com/user-attachments/assets/d602181f-eb18-499c-a8bc-9a9ddd7bfef2)
 
+### Licensing Representations Query
+
 ![image](https://github.com/user-attachments/assets/ad1dc497-f1da-46fe-891d-2397e7e12b99)
