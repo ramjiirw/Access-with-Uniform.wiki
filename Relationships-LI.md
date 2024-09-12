@@ -10,4 +10,5 @@ LICASE > LIPARTY > LIPCONTACT
 
 ### Licensing Representations
 
-![LI Representations LICASE-LIPARTY-LIREPRSTN](https://github.com/ramjiirw/Access-with-Uniform/assets/160412030/e41b7f37-710c-416b-83d2-318b111bbdc4)
+![image](https://github.com/user-attachments/assets/d602181f-eb18-499c-a8bc-9a9ddd7bfef2)
+
