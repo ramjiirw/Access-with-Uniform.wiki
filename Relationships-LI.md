@@ -4,6 +4,10 @@ LICASE > LIPARTY > LIPCONTACT
 
 ![LICASE - LIPARTY - LIPCONTACT](https://github.com/ramjiirw/Access-with-Uniform/assets/160412030/d4dca418-e6e5-48b3-8764-0fb7816f3982)
 
+### Party Types
+![image](https://github.com/user-attachments/assets/3eb3b8c5-91c3-40cb-8951-3a24ca7fc748)
+
+
 ### Licensing Risk
 
 ![LI Risk](https://github.com/ramjiirw/Access-with-Uniform/assets/160412030/cd7ca2f3-6164-4352-9ab4-3cc35278ac43)
