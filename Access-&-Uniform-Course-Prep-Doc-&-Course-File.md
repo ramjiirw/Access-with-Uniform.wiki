@@ -1,4 +1,4 @@
-### Course Preparation delegates must follow
+### Course Preparation delegates <u>must follow</u>
 
 **Please ensure to action what is required in this document, including <u>the section in yellow</u>**
 
