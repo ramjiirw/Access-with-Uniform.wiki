@@ -1,7 +1,9 @@
 ### Course Preparation delegates must follow
 
+**Please ensure to action what is required in this, including <u>the section in yellow</u>**
+
 ### PDF Version
-[Access With Uniform Course Profile Remote 2023 V3.pdf](https://github.com/user-attachments/files/17346226/Access.With.Uniform.Course.Profile.Remote.2023.V3.pdf)
+[Access With Uniform Course Profile Remote 2023 V3.pdf](https://github.com/user-attachments/files/17346226/Access.With.Uniform.Course.Profile.Remote.2023.V3.pdf)  <br><br>
 
 
 ![c6f511b1-3db7-465e-8350-a6b5c10376a9-0](https://github.com/user-attachments/assets/2593a866-23b6-40a3-b0d1-5430552078d7)
