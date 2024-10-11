@@ -1,4 +1,4 @@
-#Course Preparation delegates <u>must follow</u>
+# Course Preparation delegates <u>must follow</u>
 
 **Please ensure to action what is required in this document, including <u>the section in yellow</u>**
 
@@ -10,7 +10,7 @@
 
 PDF Version: [Access With Uniform Course Profile Remote 2023 V3.pdf](https://github.com/user-attachments/files/17346226/Access.With.Uniform.Course.Profile.Remote.2023.V3.pdf)  <br><br>
 
-#Course Template to Download 
+# Course Template to Download 
 Instructions: Unzip the file and place the unzipped file on a network that can access the OBDC connection. Use the course prep document above to test the ODBC connection using this file.
 
 [Access & Uniform Course File (Caps Functions 2020) V21.zip](https://github.com/ramjiirw/Access-with-Uniform/files/15250708/Access.Uniform.Course.File.Caps.Functions.2020.V21.zip)
