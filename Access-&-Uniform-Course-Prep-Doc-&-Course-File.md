@@ -1,15 +1,11 @@
 ### Course Preparation delegates must follow
 
 ### PDF Version
-
-[Access With Uniform Course Profile Remote 2023 V3.pdf](https://github.com/ramjiirw/Access-with-Uniform/files/15159594/Access.With.Uniform.Course.Profile.Remote.2023.V3.pdf)
-
-
-![0001](https://github.com/ramjiirw/Access-with-Uniform/assets/160412030/130a601e-2623-442b-84bf-b8ae3a326cd9)
-![0002](https://github.com/ramjiirw/Access-with-Uniform/assets/160412030/d6f20fda-9fc0-47ac-8adf-d5c6ff6feb1e)
-![0003](https://github.com/ramjiirw/Access-with-Uniform/assets/160412030/e3fc596f-5f0e-43fe-b1cd-810f1799b9c0)
-![0004](https://github.com/ramjiirw/Access-with-Uniform/assets/160412030/67183170-3737-4429-9c46-9b84ed1d4bc1)
-![0005](https://github.com/ramjiirw/Access-with-Uniform/assets/160412030/9160268e-9cd7-46b0-b632-ef819278e4ed)
+[Access With Uniform Course Profile Remote 2023 V3.pdf](https://github.com/user-attachments/files/17346226/Access.With.Uniform.Course.Profile.Remote.2023.V3.pdf)
 
 
-
+![c6f511b1-3db7-465e-8350-a6b5c10376a9-0](https://github.com/user-attachments/assets/2593a866-23b6-40a3-b0d1-5430552078d7)
+![c6f511b1-3db7-465e-8350-a6b5c10376a9-1](https://github.com/user-attachments/assets/9b688e1a-30a8-4a03-802e-fca1f16ffdbd)
+![c6f511b1-3db7-465e-8350-a6b5c10376a9-2](https://github.com/user-attachments/assets/75f78699-64a8-4a5f-8d4a-aad753c718b1)
+![c6f511b1-3db7-465e-8350-a6b5c10376a9-3](https://github.com/user-attachments/assets/2bea3d2a-3757-4cd0-9424-202c54f20bf5)
+![c6f511b1-3db7-465e-8350-a6b5c10376a9-4](https://github.com/user-attachments/assets/a7ef7985-7299-44ef-9dea-6b6c338fb253)
