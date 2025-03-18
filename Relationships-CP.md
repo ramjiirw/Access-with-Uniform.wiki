@@ -14,9 +14,11 @@
 
 ![CP Relats](https://github.com/ramjiirw/Access-with-Uniform/assets/160412030/53011263-5803-458a-8657-6483f90d4ed7)
 
+
 ## FHRS/FHIS
 
-CPINFO (KEYVAL) -> CPFHRSREC (PKEYVAL)
+CPINFO (KEYVAL) -> CPFHRSREC (PKEYVAL)  <br><br> <br>
+
 
 
 
