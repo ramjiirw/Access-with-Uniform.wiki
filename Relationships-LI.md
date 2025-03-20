@@ -24,5 +24,5 @@ LICASE > LIPARTY > LIPCONTACT
 
 ### Other Relationships (KEYVAL to PKEYVAL)
 
-Tens & Objections LICASE > LITEMPNOTICES > LIOCCOBJ
+Tens & Objections: LICASE > LITEMPNOTICES > LIOCCOBJ
 
