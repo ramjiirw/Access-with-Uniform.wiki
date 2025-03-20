@@ -22,3 +22,7 @@ LICASE > LIPARTY > LIPCONTACT
 
 ![image](https://github.com/user-attachments/assets/576e0fb6-6bc6-4264-8fa4-6a04f8bafc4e)
 
+### Other Relationships (KEYVAL to PKEYVAL)
+
+Tens & Objections LICASE > LITEMPNOTICES > LIOCCOBJ
+
