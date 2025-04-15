@@ -16,6 +16,7 @@
 
 ![image](https://github.com/user-attachments/assets/a5b9e4fe-e96d-4a79-8bd6-81fe525cf943)
 
+![image](https://github.com/user-attachments/assets/4375f3e0-60a9-4cbe-b12c-e141c4b55820)
 
 
 ### Building Safety Regulator KPI's & Uniform
