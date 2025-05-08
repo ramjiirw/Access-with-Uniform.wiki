@@ -10,6 +10,11 @@ Number 2: This join [Outer Left Join] will look for cases in the left table, and
 
 ![image](https://github.com/user-attachments/assets/16fd3425-ffad-4b4d-bf3e-a8e397b8d664)
 
+To change the relationship - double click the join line
+
+![image](https://github.com/user-attachments/assets/0259cce2-6230-4729-8550-a495a3692531)
+
+
 
 
 
