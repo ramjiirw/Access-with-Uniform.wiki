@@ -8,7 +8,10 @@
 1. Right click the image
 2. Click 'Save image as...'
 
-### SB Main Case Table Relationships
-![image](https://github.com/user-attachments/assets/1d5ab5ec-41ab-445b-8a33-37c46a389ddf)
+### SB Case Table Relationships
+![image](https://github.com/user-attachments/assets/5edf6a06-158d-47f4-92f4-bf2a2e962905)
+![image](https://github.com/user-attachments/assets/ad1b4fef-eca9-43d7-a05b-03aed963fc82)
+
+
 
 
